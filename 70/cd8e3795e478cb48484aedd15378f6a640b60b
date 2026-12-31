@@ -1,0 +1,29 @@
+src/openenv/core/containers/runtime/daytona_provider.py
+  s_b7a187251a0d07::t_508e43e3e20693 42-44
+  s_b7a187251a0d07::t_af8bb0bdebc59f 19
+  s_b7a187251a0d07::t_c70bfcbba45b04 45,219-220,241-244,541-542,544-545,567-571,608,630-633,648-664,669-670,716-718
+docs/source/guides/runtime-providers.md
+  s_b7a187251a0d07::t_71d398db9be64a 185-187,208-212
+envs/grid_world_env/uv.lock
+  s_b7a187251a0d07::t_e3d94308cc09e3 1322
+pyproject.toml
+  s_b7a187251a0d07::t_edb700db3a4c89 44-45
+tests/test_core/test_daytona_provider.py
+  s_b7a187251a0d07::t_ada7efa518e74f 178-192,195-209,239-240,254,259-260,263-265,284,291-298,306,413-438,440-441,446-506,693,700,1159-1163,1198,1574
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "70cd8e3795e478cb48484aedd15378f6a640b60b",
+  "prompts": {},
+  "sessions": {
+    "s_b7a187251a0d07": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d334aead6ffeukPEBaduVQOa3D",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
